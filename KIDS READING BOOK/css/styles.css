@@ -1,0 +1,383 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #f7f7f7;
+}
+
+.navbar {
+    background: #092258;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 40px;
+}
+
+.nav-logo img {
+    height: 38px;
+    width: auto;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 28px;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 0;
+}
+
+.login-btn {
+    background: #ff8e3c;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 6px;
+    padding: 8px 20px;
+    margin-left: 10px;
+}
+
+.feature-section {
+    background: #11255d;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 54px 48px;
+    gap: 40px;
+}
+
+.feature-text {
+    max-width: 520px;
+}
+
+.feature-text h1 {
+    font-size: 2.2rem;
+    margin-bottom: 18px;
+}
+
+.feature-text p {
+    font-size: 1.13rem;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.feature-buttons {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.feature-btn-orange {
+    background: #ff8e3c;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 26px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.feature-btn-outline {
+    background: none;
+    border: 2px solid #fff;
+    color: #fff;
+    border-radius: 6px;
+    padding: 11px 24px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.feature-image img {
+    border-radius: 18px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.13);
+    max-width: 1000px;
+    width: 50%;         /* Add this */
+    display: block;      /* Good practice for responsive images */
+}
+.feature-image {
+    flex: 1;             /* Ensure container can grow */
+    text-align: right;   /* Align right if desired */
+}
+
+.storytime-section {
+    background: #F5F5F1;
+    padding: 58px 0 56px 0;
+}
+.storytime-row {
+    display: flex;
+    align-items: center;
+    max-width: 1180px;
+    margin: 0 auto;
+    gap: 48px;
+}
+.storytime-image img {
+    max-width: 420px;
+    width: 100%;
+    display: block;
+}
+.storytime-content {
+    flex: 1;
+}
+.storytime-content h2 {
+    color: #1a3775;
+    font-size: 2rem;
+    margin-bottom: 14px;
+    font-weight: bold;
+}
+.storytime-content p {
+    color: #222;
+    font-size: 1.09rem;
+    margin-bottom: 26px;
+    line-height: 1.6;
+}
+.orange-btn {
+    background: #ff8e3c;
+    color: #fff;
+    border: none;
+    padding: 13px 30px;
+    border-radius: 7px;
+    font-weight: bold;
+    font-size: 1.06rem;
+    cursor: pointer;
+}
+.familyplan-section {
+    background: #fff;
+    padding: 64px 0 56px 0;
+    border-top: 2px solid #d9d9d9;
+}
+.familyplan-row {
+    display: flex;
+    align-items: center;
+    max-width: 1180px;
+    margin: 0 auto;
+    gap: 48px;
+}
+.familyplan-content {
+    flex: 1.2;
+}
+.familyplan-content h2 {
+    color: #21509e;
+    font-size: 2rem;
+    margin-bottom: 11px;
+    font-weight: bold;
+}
+.familyplan-content p {
+    color: #222;
+    font-size: 1.07rem;
+    margin-bottom: 23px;
+    line-height: 1.6;
+}
+.familyplan-image img {
+    max-width: 330px;
+    width: 100%;
+    display: block;
+    border-radius: 8px;
+}
+/* BookChat Section */
+.bookchat-section {
+  background-color: #b9e4f9;
+  padding: 60px 20px;
+}
+
+.bookchat-section .container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.video-container {
+  position: relative;
+}
+
+.video-container img {
+  width: 350px;
+  border-radius: 10px;
+}
+
+.play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 40px;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 10px 20px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.text-content {
+  flex: 1;
+  min-width: 300px;
+}
+
+.text-content h2 {
+  color: #003366;
+  margin-bottom: 15px;
+}
+
+.text-content p {
+  color: #333;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.btn {
+  background-color: #ff7f32;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Bridge Section */
+.bridge-section {
+  background-color: #fff;
+  padding: 60px 20px;
+}
+
+.bridge-section .container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  max-width: 1000px;
+  margin: auto;
+  gap: 40px;
+}
+
+.image-container img {
+  width: 200px;
+}
+
+/* Testimonial Section */
+.testimonial-section {
+  display: flex;
+  flex-wrap: wrap;
+  background: linear-gradient(90deg, #a0002e 50%, #b00040 50%);
+  color: white;
+  text-align: center;
+}
+
+.testimonial, .reviews {
+  flex: 1;
+  padding: 60px 20px;
+}
+
+blockquote {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 8px;
+  font-style: italic;
+  margin-bottom: 15px;
+}
+
+.reviews h3 {
+  margin-bottom: 20px;
+}
+
+.logos img {
+  margin: 0 10px;
+  width: 80px;   /* adjust width as needed */
+  height: auto;  /* keeps aspect ratio */
+  object-fit: contain; /* ensures logos don't stretch */
+  opacity: 0.9;  /* slight transparency for a softer look */
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+/* Footer */
+footer {
+  background-color: #003366;
+  color: white;
+  padding: 40px 20px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.footer-column h4 {
+  margin-bottom: 10px;
+  color: #ffb347;
+}
+
+.footer-column a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  display: inline-block;
+  margin-bottom: 5px;
+}
+
+.footer-column a:hover {
+  text-decoration: underline;
+}
+
+.social-icons a {
+  font-size: 20px;
+  margin-right: 10px;
+  text-decoration: none;
+}
+.social-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.social-icons a img {
+  width: 28px;
+  height: 28px;
+  filter: invert(1); /* makes icons white for dark footer */
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 13px;
+  border-top: 1px solid #fff3;
+  padding-top: 10px;
+}
+
+
+@media (max-width: 900px) {
+    .storytime-row, .familyplan-row {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+    .storytime-image img, .familyplan-image img {
+        margin: 0 auto;
+    }
+}
+
+
+
+@media (max-width: 900px) {
+    .feature-section {
+        flex-direction: column;
+        padding: 32px 14px;
+        text-align: center;
+    }
+    .feature-image img {
+        margin: 0 auto;
+    }
+}

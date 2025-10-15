@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Read Together From Anywhere</title>
+    <link rel="stylesheet" href="css/styles.css">
+<style>
+/* GLOBAL STYLES AND RESETS */
+/* Note: Since we are not including <body>, these styles rely on the parent page's body styles. */
+.intro-section {
+    display: flex;
+    align-items: center; 
+    justify-content: space-between;
+    padding: 60px 40px;
+    background: #11255d; 
+    gap: 40px;
+    font-family: 'Open Sans', Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.intro-text {
+    flex: 1; 
+    padding-right: 30px;
+}
+
+.intro-text h1 {
+    font-size: 2.5rem;
+    margin: 0 0 20px 0;
+    line-height: 1.2;
+    color: white;
+}
+
+.intro-text p {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.learn-more-btn {
+    background: #ff8e3c; 
+    color: #fff;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.learn-more-btn:hover {
+    background-color: #e68900;
+}
+
+.intro-video {
+    flex: 1; 
+    text-align: right;
+}
+
+.intro-video img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* GETTING STARTED SECTION STYLES */
+.getting-started-section {
+    background-color: white; 
+    max-width: 1200px; 
+    margin: 0 auto;
+    padding: 60px 20px;
+    text-align: center;
+    font-family: 'Open Sans', Arial, sans-serif; 
+}
+
+.getting-started-section h1 {
+    font-size: 2.5em;
+    color: #00005b; 
+    font-weight: 800;
+    margin-bottom: 50px;
+}
+
+/* Three-column layout setup */
+.steps-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px; 
+}
+
+.step-card {
+    flex: 1; 
+    padding: 0 10px;
+    text-align: center;
+}
+
+/* Step Number Badge */
+.step-header {
+    margin-bottom: 20px;
+}
+
+.step-number {
+    display: inline-block;
+    background-color: #00005b; 
+    color: white;
+    font-weight: bold;
+    padding: 5px 15px;
+    border-radius: 4px; 
+    font-size: 0.9em;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Illustration/Image Handling */
+.step-illustration {
+    margin-bottom: 25px;
+    display: block; 
+}
+
+.step-illustration img {
+    max-width: 100%; 
+    height: auto;
+}
+
+/* Title and Description */
+.step-card .step-title {
+    font-size: 1.5em;
+    color: #00005b; 
+    font-weight: 700;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.step-card .step-description {
+    font-size: 1em;
+    color: #555; 
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* MEDIA QUERIES (Responsiveness) */
+
+/* Tablet and Mobile (Stacks Sections) */
+@media (max-width: 900px) {
+    .intro-section {
+        flex-direction: column;
+        text-align: center;
+    }
+    .intro-text {
+        padding-right: 0;
+        margin-bottom: 30px;
+    }
+    .intro-video {
+        text-align: center;
+    }
+}
+
+/* Mobile (Stacks Step Cards) */
+@media (max-width: 768px) {
+    .steps-container {
+        flex-direction: column;
+        gap: 50px; 
+    }
+
+    .getting-started-section h1 {
+        font-size: 2em;
+    }
+}
+</style>
+</head>
+<body>
+    <!-- Header (Navbar) -->
+    <nav class="navbar">
+        <div class="nav-logo">
+            <img src="images/logo.jpeg" alt="Logo" />
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="schools.html">SCHOOLS</a></li>
+            <li><a href="library.html">LIBRARY</a></li>
+            <li><a href="pricing.html">PRICING</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="login.html" class="login-btn">LOGIN</a></li>
+        </ul>
+    </nav>
+
+<section class="intro-section">
+    <div class="intro-text">
+        <h1>Introducing the <br>
+            Guest Reader<br> Program</h1>
+        <p>Our FREE program combines videochat<br> technology with over 1,000 interactive, digitized <br> books to help volunteers read to their child's class <br> anytime, from anywhere.<br><br>FREE for Teachers & Volunteers</p>
+        <button class="learn-more-btn">LEARN MORE</button>
+    </div>
+    <div class="intro-video">
+        <img src="images/lion.jpeg" alt="Video Preview">
+    </div>
+</section>
+
+<section class="getting-started-section">
+    <h1>Getting started is easy as 1-2-read!</h1>
+
+    <div class="steps-container">
+
+        <div class="step-card">
+            <div class="step-header">
+                <span class="step-number">STEP 1</span>
+            </div>
+            <div class="step-illustration">
+                <img src="images/Copy of Copy of pricing-11.50748280.png" alt="Laptop with login screen">
+            </div>
+            <h2 class="step-title">Set up your FREE account</h2>
+            <p class="step-description">
+                Sign up using the **Teacher Code** located on the Guest Reader Program flyer, or in the email from your child's teacher.
+            </p>
+        </div>
+
+        <div class="step-card">
+            <div class="step-header">
+                <span class="step-number">STEP 2</span>
+            </div>
+            <div class="step-illustration">
+                <img src="images/Copy of Copy of pricing-22.0265d8e4.png" alt="Calendar with checkmark and clock">
+            </div>
+            <h2 class="step-title">Choose a timeslot</h2>
+            <p class="step-description">
+                Teachers set the schedule, you pick the available slot between your afternoon meetings — and the book you'd like to read! We'll handle the rest.
+            </p>
+        </div>
+
+        <div class="step-card">
+            <div class="step-header">
+                <span class="step-number">STEP 3</span>
+            </div>
+            <div class="step-illustration">
+                <img src="images/Copy of Copy of pricing-33.8c707c7e.png" alt="Teacher reading to children">
+            </div>
+            <h2 class="step-title">Enjoy story time together!</h2>
+            <p class="step-description">
+                While most volunteer sessions last about 10 minutes, you'll have plenty of time to read, answer questions, and chat with the class.
+            </p>
+        </div>
+
+    </div>
+</section>
+<!-- Footer -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-column">
+      <h4>Kids Reading</h4>
+      <a href="#">About us</a><br>
+      <a href="#">Library</a><br>
+      <a href="#">Pricing</a><br>
+      <a href="#">Blog</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>Help</h4>
+      <a href="#">Support & FAQ</a><br>
+      <a href="#">Terms of service</a><br>
+      <a href="#">Privacy</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>Social Media</h4>
+     <div class="social-icons">
+  <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook"></a>
+  <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram"></a>
+  <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitter.svg" alt="Twitter"></a>
+  <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/youtube.svg" alt="YouTube"></a>
+</div>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© Copyright | Terms of Service | Privacy | Blog | Patent</p>
+  </div>
+</footer>
+
+
+</body>
+</html>

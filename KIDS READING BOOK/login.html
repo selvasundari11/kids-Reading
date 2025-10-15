@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Read Together From Anywhere</title>
+    <link rel="stylesheet" href="css/styles.css">
+<style>
+    /* --- General Setup & Typography --- */
+:root {
+    --light-blue-bg: #e0f7fa; /* Light blue background from the image */
+    --text-color: #333;
+    --apple-black: #000000;
+    --google-white: #ffffff;
+    --orange-primary: #f99d45;
+    --link-blue: #007bff;
+}
+
+.trial-signup-container {
+    font-family: Arial, sans-serif;
+    background-color: var(--light-blue-bg);
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Make it full height for better centering effect */
+    color: var(--text-color);
+}
+
+.signup-box {
+    max-width: 450px;
+    width: 100%;
+    text-align: center;
+}
+
+/* --- Header Text --- */
+.header-text {
+    margin-bottom: 30px;
+}
+
+.header-text h2 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.header-text p {
+    font-size: 1em;
+    color: #555;
+}
+
+/* --- Social Buttons --- */
+.social-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 12px 20px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+/* Google Button */
+.google-button {
+    background-color: var(--google-white);
+    color: var(--text-color);
+    border-color: #ddd;
+}
+
+.google-button:hover {
+    background-color: #f0f0f0;
+}
+
+/* Apple Button */
+.apple-button {
+    background-color: var(--apple-black);
+    color: var(--google-white);
+}
+
+.apple-button:hover {
+    background-color: #333;
+}
+
+.social-button .icon {
+    /* These placeholders are for visual layout only. In a real project, replace 'img' */
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    /* Mock-up for the icon color/shape */
+    background-color: transparent;
+}
+
+.apple-button .icon {
+     /* Mock-up for the icon color/shape */
+    background-color: transparent;
+    filter: invert(1); /* Simulate white icon */
+}
+
+/* --- Divider --- */
+.divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #ccc;
+    height: 1px;
+}
+
+.divider-text {
+    padding: 0 10px;
+    font-size: 0.9em;
+    color: #777;
+}
+
+/* --- Form Inputs --- */
+.login-form {
+    width: 100%;
+}
+
+.form-input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+    font-size: 1em;
+}
+
+.form-input::placeholder {
+    color: #aaa;
+}
+
+/* --- Submit Button --- */
+.start-reading-button {
+    width: 100%;
+    padding: 14px;
+    background-color: var(--orange-primary);
+    color: var(--google-white);
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 5px;
+    transition: background-color 0.2s;
+}
+
+.start-reading-button:hover {
+    background-color: #e58d34;
+}
+
+/* --- Footer Links --- */
+.footer-links {
+    margin-top: 25px;
+    font-size: 0.9em;
+    line-height: 1.4;
+    color: #555;
+}
+
+.policy-link, .help-link, .signup-link {
+    color: var(--link-blue);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.policy-link:hover, .help-link:hover, .signup-link:hover {
+    color: #0056b3;
+}
+
+.new-user {
+    margin-top: 15px;
+}
+</style>
+</head>
+<body>
+    <!-- Header (Navbar) -->
+    <nav class="navbar">
+        <div class="nav-logo">
+            <img src="images/logo.jpeg" alt="Logo" />
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="schools.html">SCHOOLS</a></li>
+            <li><a href="library.html">LIBRARY</a></li>
+            <li><a href="pricing.html">PRICING</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="login.html" class="login-btn">LOGIN</a></li>
+        </ul>
+    </nav>
+<div class="trial-signup-container">
+    <div class="signup-box">
+        <div class="header-text">
+            <h2>Start Your Free Trial Now!</h2>
+            <p>Sign up now to claim your FREE 7-day trial of KidsReading Gold!</p>
+        </div>
+
+        <button class="social-button google-button">
+            <img src="google-icon-placeholder.svg" alt="Google logo" class="icon">
+            CONTINUE WITH GOOGLE
+        </button>
+
+        <button class="social-button apple-button">
+            <img src="apple-icon-placeholder.svg" alt="Apple logo" class="icon">
+            CONTINUE WITH APPLE
+        </button>
+
+        <div class="divider">
+            <span class="divider-text">or</span>
+        </div>
+
+        <form class="login-form">
+            <input type="email" placeholder="Email" class="form-input">
+            <input type="password" placeholder="Password" class="form-input">
+
+           <button type="button" class="start-reading-button" onclick="window.location.href='library.html'">START READING</button>
+
+        </form>
+
+        <div class="footer-links">
+            <p>By continuing, you agree to our<br>
+                <a href="#" class="policy-link">Terms of service</a> and <a href="#" class="policy-link">Privacy policy</a>
+            </p>
+            <p>Need help Logging in? <a href="#" class="help-link">Click here</a></p>
+            <p class="new-user">New to KidsReading? <a href="#" class="signup-link">SIGN UP</a></p>
+        </div>
+    </div>
+</div>
+<!-- Footer -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-column">
+      <h4>Kids Reading</h4>
+      <a href="#">About us</a><br>
+      <a href="#">Library</a><br>
+      <a href="#">Pricing</a><br>
+      <a href="#">Blog</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>Help</h4>
+      <a href="#">Support & FAQ</a><br>
+      <a href="#">Terms of service</a><br>
+      <a href="#">Privacy</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>Social Media</h4>
+     <div class="social-icons">
+  <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook"></a>
+  <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram"></a>
+  <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitter.svg" alt="Twitter"></a>
+  <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/youtube.svg" alt="YouTube"></a>
+</div>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© Copyright | Terms of Service | Privacy | Blog | Patent</p>
+  </div>
+</footer>
+
+
+</body>
+</html>

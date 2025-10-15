@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Read Together From Anywhere</title>
+    <link rel="stylesheet" href="css/styles.css">
+<style>
+    /* --- General Reset and Colors --- */
+:root {
+    --light-blue: #e0f7fa; /* Background color for the table area */
+    --dark-blue: #007bff; /* Primary link/highlight color (approximate) */
+    --gold-orange: #f99d45; /* Gold button color */
+    --text-color: #333;
+    --dark-bg: #1c3c54; /* Dark blue background for perks section */
+    --white: #ffffff;
+    --check-green: #38c172;
+    --x-red: #e3342f;
+}
+
+/* --- Section 1: Plan Comparison Table --- */
+.plan-comparison-container {
+    font-family: Arial, sans-serif;
+    padding: 40px 20px;
+    background-color: var(--light-blue);
+    text-align: center;
+}
+
+.plan-header h2 {
+    font-size: 2em;
+    color: var(--text-color);
+    margin-bottom: 5px;
+}
+
+.plan-header p {
+    color: var(--text-color);
+    margin-bottom: 40px;
+}
+
+.plans-table {
+    display: flex;
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: var(--white);
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.feature-column {
+    flex: 1.5; /* Takes up slightly more space for text */
+    text-align: left;
+    padding-right: 20px;
+    color: var(--text-color);
+}
+
+.plan-column {
+    flex: 1;
+    text-align: center;
+    padding: 0 10px;
+    border-left: 1px solid #eee;
+}
+
+.plan-column:first-of-type {
+    border-left: none;
+}
+
+.plan-name-placeholder {
+    height: 60px; /* Aligns with .plan-name height */
+}
+
+.plan-name {
+    height: 60px;
+    line-height: 60px;
+    font-weight: bold;
+    font-size: 1.2em;
+    margin: 0;
+    color: var(--text-color);
+}
+
+.feature-row {
+    min-height: 50px; /* Consistent height for all rows */
+    display: flex;
+    align-items: center;
+    padding: 5px 0;
+    border-top: 1px solid #eee;
+    font-size: 0.95em;
+    position: relative;
+    justify-content: center; /* Center content in plan columns */
+}
+.feature-column .feature-row {
+    justify-content: flex-start; /* Left-align content in feature column */
+}
+
+
+.subtext {
+    display: block;
+    font-size: 0.75em;
+    color: #777;
+    line-height: 1.2;
+}
+.feature-column .feature-row .subtext {
+    margin-left: 0;
+    font-size: 0.8em;
+}
+
+.info-icon {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    border: 1px solid var(--text-color);
+    text-align: center;
+    line-height: 13px;
+    font-size: 0.7em;
+    font-style: normal;
+    font-weight: bold;
+    margin-left: 5px;
+    cursor: help;
+}
+
+.check-mark {
+    color: var(--check-green);
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.x-mark {
+    color: var(--x-red);
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.price {
+    font-size: 1.1em;
+    font-weight: bold;
+    padding: 20px 0;
+    color: var(--text-color);
+    line-height: 1.4;
+}
+
+.plan-button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 20px;
+    width: 80%;
+    transition: background-color 0.3s;
+}
+
+.stay-free-button {
+    background-color: var(--white);
+    color: var(--dark-blue);
+    border: 2px solid var(--dark-blue);
+}
+
+.stay-free-button:hover {
+    background-color: #f0f0f0;
+}
+
+.family-gold-button {
+    background-color: var(--gold-orange);
+    color: var(--white);
+    border: 2px solid var(--gold-orange);
+}
+
+.family-gold-button:hover {
+    background-color: #e58d34;
+}
+
+/* --- Section 2: Gold Plan Perks --- */
+.perks-container {
+    background-color: var(--dark-bg);
+    color: var(--white);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.perks-header {
+    font-size: 2em;
+    margin-bottom: 40px;
+}
+
+.perks-grid {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.perk-item {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.perk-image {
+    /* Placeholder styles for the circular icon area */
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    /* Use a light color to show the circle boundary, assuming the real images are inside */
+    background-color: rgba(255, 255, 255, 0.1); 
+    /* In a real app, you would use background-image or an <img> tag here */
+    border: 5px solid rgba(255, 255, 255, 0.2); 
+}
+
+/* Mock-up styles to differentiate the placeholders */
+.bookshelf-icon::after { content: '📚'; font-size: 4em; line-height: 150px; }
+.bookmark-icon::after { content: '🔖'; font-size: 4em; line-height: 150px; }
+.share-icon::after { content: '😊'; font-size: 4em; line-height: 150px; }
+
+
+.perk-text {
+    font-size: 1.1em;
+    font-weight: bold;
+    max-width: 180px; /* Keep text centered and concise */
+}
+</style>
+</head>
+<body>
+    <!-- Header (Navbar) -->
+    <nav class="navbar">
+        <div class="nav-logo">
+            <img src="images/logo.jpeg" alt="Logo" />
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="schools.html">SCHOOLS</a></li>
+            <li><a href="library.html">LIBRARY</a></li>
+            <li><a href="pricing.html">PRICING</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="login.html" class="login-btn">LOGIN</a></li>
+        </ul>
+    </nav>
+<div class="plan-comparison-container">
+    <div class="plan-header">
+        <h2>Enjoy (way) more with KidsReading Gold</h2>
+        <p>Take advantage of our Gold Family Plan option to experience all the benefits KidsReading has to offer.</p>
+    </div>
+
+    <div class="plans-table">
+        <div class="feature-column">
+            <div class="plan-name-placeholder"></div>
+            <div class="feature-row">BookChat with the ones you love</div>
+            <div class="feature-row">Full Library access<span class="subtext">(over 1,000 books and counting!)</span></div>
+            <div class="feature-row">Create customized bookshelves <span class="info-icon">i</span></div>
+            <div class="feature-row">Bookmarks <span class="info-icon">i</span></div>
+            <div class="feature-row">Share Gold with 4 others, <span class="info-icon">i</span><span class="subtext">(They'll have full Gold plan benefits)</span></div>
+        </div>
+
+        <div class="plan-column free-plan">
+            <h3 class="plan-name">Free Plan</h3>
+            <div class="feature-row"><span class="check-mark">✓</span></div>
+            <div class="feature-row">Limited <span class="info-icon">?</span><span class="subtext">(5 books rotate monthly)</span></div>
+            <div class="feature-row"><span class="x-mark">✕</span></div>
+            <div class="feature-row"><span class="x-mark">✕</span></div>
+            <div class="feature-row"><span class="x-mark">✕</span></div>
+            <div class="price">FREE<br>Forever</div>
+            <button class="plan-button stay-free-button">STAY FREE</button>
+        </div>
+
+        <div class="plan-column gold-plan">
+            <h3 class="plan-name">Gold Family Plan</h3>
+            <div class="feature-row"><span class="check-mark">✓</span></div>
+            <div class="feature-row"><span class="check-mark">✓</span></div>
+            <div class="feature-row"><span class="check-mark">✓</span></div>
+            <div class="feature-row"><span class="check-mark">✓</span></div>
+            <div class="feature-row"><span class="check-mark">✓</span></div>
+            <div class="price">$14.99/monthly<br>$$99.99/annually</div>
+            <button class="plan-button family-gold-button">FAMILY GOLD</button>
+        </div>
+    </div>
+</div>
+
+<div class="perks-container">
+    <h2 class="perks-header">Gold Plan Perks</h2>
+    <div class="perks-grid">
+        <div class="perk-item">
+            <div class="perk-image bookshelf-icon"></div>
+            <p class="perk-text">Create customized bookshelves</p>
+        </div>
+        <div class="perk-item">
+            <div class="perk-image bookmark-icon"></div>
+            <p class="perk-text">Save your spot</p>
+        </div>
+        <div class="perk-item">
+            <div class="perk-image share-icon"></div>
+            <p class="perk-text">Share Gold with Family</p>
+        </div>
+    </div>
+</div>
+<!-- Footer -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-column">
+      <h4>Kids Reading</h4>
+      <a href="#">About us</a><br>
+      <a href="#">Library</a><br>
+      <a href="#">Pricing</a><br>
+      <a href="#">Blog</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>Help</h4>
+      <a href="#">Support & FAQ</a><br>
+      <a href="#">Terms of service</a><br>
+      <a href="#">Privacy</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>Social Media</h4>
+     <div class="social-icons">
+  <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook"></a>
+  <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram"></a>
+  <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitter.svg" alt="Twitter"></a>
+  <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/youtube.svg" alt="YouTube"></a>
+</div>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© Copyright | Terms of Service | Privacy | Blog | Patent</p>
+  </div>
+</footer>
+
+
+</body>
+</html>
